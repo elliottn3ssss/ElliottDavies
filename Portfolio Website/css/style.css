@@ -369,6 +369,16 @@ h2 span {
   margin: 2.5rem 0 0 auto;
 }
 
+.portfolio .page-intro .page-summary {
+  max-width: 560px;
+  margin: 2.5rem 0 0;
+  padding-left: 1.25rem;
+  border-left: 2px solid rgba(232, 121, 74, 0.72);
+  color: rgba(244, 236, 226, 0.82);
+  font-size: clamp(1.1rem, 1.7vw, 1.35rem);
+  line-height: 1.55;
+}
+
 .project-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -399,16 +409,12 @@ h2 span {
     linear-gradient(135deg, #542015, #1a0f0f 70%);
 }
 
-.project-media-1 {
-  background:
-    radial-gradient(circle at 65% 28%, rgba(232, 121, 74, 0.8), transparent 22%),
-    linear-gradient(145deg, #572015, #1d0e10 65%, #090809);
-}
-
-.project-media-2 {
-  background:
-    linear-gradient(135deg, rgba(232, 121, 74, 0.5), transparent 55%),
-    repeating-linear-gradient(120deg, #351719 0 2px, #1b1012 2px 9px);
+.project-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .project-media::after {
@@ -643,11 +649,20 @@ h2 span {
   background: var(--bg-dark);
 }
 
-.video-frame iframe {
+.video-frame-local {
+  aspect-ratio: 9 / 16;
+}
+
+.video-frame iframe,
+.video-frame video {
   display: block;
   width: 100%;
   height: 100%;
   border: 0;
+}
+
+.video-frame video {
+  object-fit: contain;
 }
 
 .video-card p {

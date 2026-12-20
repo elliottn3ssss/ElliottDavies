@@ -1,24 +1,135 @@
 const portfolioItems = [
   {
-    title: "Neon Hours",
-    description: "Produced and mixed a late-night electronic single with a wide, cinematic finish.",
-    tag: "Original Production"
+    title: "Live Event Tracking",
+    tag: "Live Event Production",
+    image: "assets/portfolio/live-event-tracking.jpeg",
+    alt: "Live event tracking console illuminated in a dark production setting."
   },
   {
-    title: "Static Heart",
-    description: "Mixed and mastered an alternative release for clarity, punch, and emotional weight.",
-    tag: "Mix / Master"
+    title: "Champions for Kids 2026",
+    description: "LED wall and stage production for Champions for Kids at Rogers Convention Center.",
+    credit: "Avad3 with Ozark Production Services",
+    tag: "Live Event Production",
+    image: "assets/portfolio/champions-for-kids-2026-led-wall.jpeg",
+    alt: "Champions for Kids stage with a wide LED wall displaying a winter scene."
+  },
+  {
+    title: "Champions for Kids — Stage Setup",
+    description: "Behind-the-scenes view of the event's LED wall and stage setup at Rogers Convention Center.",
+    credit: "Avad3 with Ozark Production Services",
+    tag: "Live Event Production",
+    image: "assets/portfolio/champions-for-kids-2026-stage-setup.jpeg",
+    alt: "Large LED wall and production equipment being set up for Champions for Kids."
+  },
+  {
+    title: "Crystal Bridges — Building Bridges",
+    description: "LED walls set for the Building Bridges event at Crystal Bridges.",
+    credit: "Forge Productions with Ozark Production Services",
+    tag: "Live Event Production",
+    image: "assets/portfolio/crystal-bridges-building-bridges-2026-led-walls.jpeg",
+    alt: "Three Crystal Bridges displays onstage in the museum's event space."
+  },
+  {
+    title: "Mercy Gala — O' Night Divine",
+    description: "Event production for Mercy Gala's O' Night Divine at Rogers Convention Center.",
+    credit: "Avad3 with Ozark Production Services",
+    tag: "Live Event Production",
+    image: "assets/portfolio/mercy-gala-2026-o-night-divine.jpeg",
+    alt: "Mercy Gala ballroom set with colorful event visuals across the stage and ceiling."
+  },
+  {
+    title: "Mercy Gala - O' Night Divine",
+    description: "Marquee lettering and event decor at the Mercy Gala at Rogers Convention Center.",
+    credit: "Stellar Party Co",
+    tag: "Live Event Production",
+    image: "assets/portfolio/mercy-gala-2026-stellarpartyco-marquee-lettering.jpeg",
+    alt: "Illuminated Mercy Ball marquee lettering surrounded by reflective decor."
+  },
+  {
+    title: "Mercy Gala - O' Night Divine",
+    description: "Commercial backdrop installations & vinyl at Rogers Convention Center.",
+    credit: "Stellar Party Co",
+    tag: "Live Event Production",
+    image: "assets/portfolio/mercy-gala-o-divine-night-backdrop-vinyl.jpeg",
+    alt: "Mercy Gala commercial backdrop installations and vinyl in the venue lobby."
+  },
+  {
+    title: "UA Fall Commencements 2026",
+    description: "Stage and venue setup for the University of Arkansas fall commencements at Bud Walton Arena.",
+    credit: "Avad3 with Ozark Production Services",
+    tag: "Live Event Production",
+    image: "assets/portfolio/ua-fall-commencements-2026.jpeg",
+    alt: "University of Arkansas commencement venue with seating and stage screens."
+  },
+  {
+    title: "Roller Red Carpet",
+    description: "LED Wall & Stagecraft at Fayetteville Town Center.",
+    credit: "Avad3 with Ozark Production Services",
+    tag: "Live Event Production",
+    image: "assets/portfolio/roller-red-carpet-fayetteville-town-center.jpeg",
+    alt: "Roller Red Carpet stage and runway with an LED wall at Fayetteville Town Center."
+  },
+  {
+    title: "Live Event Pyrotechnics",
+    description: "Pyrotechnics for live events.",
+    credit: "Rockdove with Ozark Production Services",
+    tag: "Live Event Production",
+    image: "assets/portfolio/live-event-pyrotechnics-rockdove.jpeg",
+    alt: "Pyrotechnics and red smoke over a stadium field during a live event."
+  },
+  {
+    title: "Cosmic Canopy",
+    description: "Outdoor Lighting Installation at Crystal Bridges.",
+    credit: "Ozark Production Services",
+    tag: "Live Event Production",
+    image: "assets/portfolio/cosmic-canopy-outdoor-lighting-crystal-bridges.jpeg",
+    alt: "Cosmic Canopy bench illuminated in blue and magenta outdoor lighting at Crystal Bridges."
+  },
+  {
+    title: "Stagecraft — Walmart Amphitheatre",
+    description: "Stagecraft at Walmart Amphitheatre.",
+    credit: "AWE Local Crew",
+    tag: "Live Event Production",
+    image: "assets/portfolio/stagecraft-walmart-amphitheatre.jpeg",
+    alt: "Concert stage with lighting, video screens, and audience at Walmart Amphitheatre."
+  },
+  {
+    title: "Outdoor Venue Stagecraft",
+    description: "Outdoor venue stagecraft at The Momentary.",
+    credit: "Ozark Production Services",
+    tag: "Live Event Production",
+    image: "assets/portfolio/outdoor-venue-stagecraft-the-momentary.jpeg",
+    alt: "Outdoor stage beneath a white canopy at The Momentary."
+  },
+  {
+    title: "Heartland Summit",
+    description: "Stagecraft and LED wall at The Record.",
+    credit: "Ozark Production Services",
+    tag: "Live Event Production",
+    image: "assets/portfolio/heartland-summit-the-record.jpeg",
+    alt: "Heartland Summit stage with LED walls and seating at The Record."
+  },
+  {
+    title: "LED Warehouse",
+    description: "Large-scale LED check-ins and inventory at Christ in Youth.",
+    credit: "Ozark Production Services",
+    tag: "Live Event Production",
+    image: "assets/portfolio/led-warehouse-christ-in-youth.jpeg",
+    alt: "LED panels and production equipment organized in a warehouse."
+  },
+  {
+    title: "Theatre Seating & Stage Craft",
+    description: "Theatre seating and stage craft at the Victory Theatre.",
+    credit: "Ozark Production Services",
+    tag: "Live Event Production",
+    image: "assets/portfolio/theatre-seating-stagecraft-victory-theatre.jpeg",
+    alt: "Theatre seating and stage lighting at the Victory Theatre."
   }
 ];
 
-const videos = [
-  { id: "CMmuctaTKm8", caption: "A look inside a mix session." }
-];
-
 const audioTracks = [
-  { title: "Neon Hours", role: "Mixed & Mastered", src: "assets/audio/ElliottDavies_NeonNours_Mastering Session 2026.9.mp3" },
-  { title: "Open Frequency", role: "Original Production", src: "assets/audio/track2.mp3" },
-  { title: "Static Heart", role: "Mixed & Mastered", src: "assets/audio/track3.mp3" }
+  { title: "New Pair, Don't Care", role: "Tracked, Produced, Mixed, & Mastered", src: "assets/audio/new-pair-dont-care.mp3" },
+  { title: "Neon Hours", role: "Tracked, Produced, Mixed, & Mastered", src: "assets/audio/ElliottDavies_NeonNours_Mastering Session 2026.9.mp3" }
 ];
 
 const renderPortfolio = () => {
@@ -29,45 +140,22 @@ const renderPortfolio = () => {
     "afterbegin",
     portfolioItems
       .map(
-        ({ title, description, tag }, index) => `
+        ({ title, description, credit, tag, image, alt }) => `
           <article class="project-card">
-            <div class="project-media project-media-${index + 1}">
+            <div class="project-media">
+              <img src="${image}" alt="${alt}" loading="lazy" decoding="async" />
               <span class="project-tag">${tag}</span>
             </div>
             <div class="project-content">
               <h2>${title}</h2>
-              <p>${description}</p>
+              ${description ? `<p>${description}</p>` : ""}
+              ${credit ? `<p>Credit: ${credit}</p>` : ""}
             </div>
           </article>
         `
       )
       .join("")
   );
-};
-
-const renderVideos = () => {
-  const grid = document.querySelector("[data-video-grid]");
-  if (!grid) return;
-
-  grid.innerHTML = videos
-    .map(
-      ({ id, caption }) => `
-        <article class="video-card">
-          <div class="video-frame">
-            <iframe
-              src="https://www.youtube-nocookie.com/embed/${id}"
-              title="${caption}"
-              loading="lazy"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowfullscreen
-            ></iframe>
-          </div>
-          <p>${caption}</p>
-        </article>
-      `
-    )
-    .join("");
 };
 
 const formatTime = (seconds) => {
@@ -180,6 +268,5 @@ document.querySelectorAll("[data-year]").forEach((year) => {
 });
 
 renderPortfolio();
-renderVideos();
 initAudioPlayer();
 initMobileNavigation();
