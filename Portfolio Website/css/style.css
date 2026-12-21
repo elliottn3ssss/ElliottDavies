@@ -598,74 +598,6 @@ h2 span {
   color: var(--text-cream);
 }
 
-.video-section {
-  display: grid;
-  grid-template-columns: 0.7fr 1.3fr;
-  gap: 3rem;
-  align-items: start;
-  margin-top: 14vh;
-}
-
-.project-grid + .video-section {
-  margin-top: 10vh;
-}
-
-.video-heading h2 {
-  margin-top: 1.25rem;
-  font-size: clamp(4rem, 8vw, 7rem);
-}
-
-.video-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.5rem;
-}
-
-.video-card {
-  overflow: hidden;
-  border: 1px solid rgba(232, 121, 74, 0.3);
-  background: rgba(26, 15, 15, 0.35);
-  backdrop-filter: blur(8px);
-  transition: border-color 180ms ease, transform 180ms ease;
-}
-
-.video-card:hover,
-.video-card:focus-within {
-  border-color: var(--accent-orange);
-  transform: scale(1.02);
-}
-
-.video-frame {
-  position: relative;
-  aspect-ratio: 16 / 10;
-  overflow: hidden;
-  background: var(--bg-dark);
-}
-
-.video-frame-local {
-  aspect-ratio: 9 / 16;
-}
-
-.video-frame iframe,
-.video-frame video {
-  display: block;
-  width: 100%;
-  height: 100%;
-  border: 0;
-}
-
-.video-frame video {
-  object-fit: contain;
-}
-
-.video-card p {
-  margin: 0;
-  padding: 1rem 1.1rem 1.2rem;
-  color: var(--text-muted);
-  font-size: 0.85rem;
-  line-height: 1.45;
-}
-
 .contact {
   padding: 20vh 0 18vh;
 }
@@ -684,8 +616,7 @@ h2 span {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .audio-section,
-  .video-section {
+  .audio-section {
     gap: 2rem;
   }
 }
@@ -738,14 +669,12 @@ h2 span {
     grid-template-columns: 1fr;
   }
 
-  .audio-section,
-  .video-section {
+  .audio-section {
     display: block;
     margin-top: 8rem;
   }
 
-  .audio-player-card,
-  .video-grid {
+  .audio-player-card {
     margin-top: 2.5rem;
   }
 }
@@ -803,10 +732,6 @@ h2 span {
 
   .project-card {
     margin-bottom: 3rem;
-  }
-
-  .video-section {
-    margin-top: 6rem;
   }
 
   .contact {
