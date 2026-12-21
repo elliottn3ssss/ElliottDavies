@@ -177,12 +177,16 @@ h2 span {
 .landing-hero h1 {
   max-width: 850px;
   margin-top: 1.5rem;
-  font-size: clamp(5rem, 14vw, 11rem);
+  font-size: clamp(2rem, 10vw, 8rem);
 }
 
 .landing-intro {
   max-width: 720px;
   margin-top: 3.5rem;
+}
+
+.landing-intro p + p {
+  margin-top: 1.5rem;
 }
 
 .landing-intro p,
@@ -196,9 +200,9 @@ h2 span {
 
 .what-i-do {
   display: flex;
-  max-width: 920px;
-  align-items: center;
-  gap: clamp(1.5rem, 5vw, 5rem);
+  max-width: 1100px;
+  align-items: flex-start;
+  gap: clamp(1.5rem, 4vw, 4rem);
   margin: 4.5rem 0 3rem;
   padding-top: 1.2rem;
   border-top: 1px solid var(--line);
@@ -217,8 +221,8 @@ h2 span {
 .skills-list {
   display: grid;
   width: 100%;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 1.25rem;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem 1.5rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -227,8 +231,6 @@ h2 span {
 .skills-list li {
   display: flex;
   min-width: 0;
-  flex-direction: column;
-  gap: 0.7rem;
   color: var(--text-muted);
   font-size: 0.68rem;
   letter-spacing: 0.08em;
@@ -402,27 +404,16 @@ h2 span {
 
 .project-media {
   position: relative;
-  min-height: 280px;
+  aspect-ratio: 16 / 10;
   overflow: hidden;
-  background:
-    linear-gradient(145deg, rgba(232, 121, 74, 0.38), rgba(20, 10, 10, 0.75)),
-    linear-gradient(135deg, #542015, #1a0f0f 70%);
+  background: var(--bg-dark);
 }
 
 .project-media img {
-  position: absolute;
-  inset: 0;
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-}
-
-.project-media::after {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(20, 10, 10, 0.05), rgba(20, 10, 10, 0.72));
-  content: "";
-  pointer-events: none;
 }
 
 .project-tag {
@@ -430,7 +421,9 @@ h2 span {
   top: 1rem;
   left: 1rem;
   z-index: 1;
-  color: var(--accent-orange);
+  padding: 0.45rem 0.6rem;
+  color: var(--text-cream);
+  background: rgba(20, 10, 10, 0.78);
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -613,7 +606,7 @@ h2 span {
   margin-top: 14vh;
 }
 
-.video-section + .project-grid {
+.project-grid + .video-section {
   margin-top: 10vh;
 }
 
@@ -624,7 +617,7 @@ h2 span {
 
 .video-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1fr;
   gap: 1.5rem;
 }
 
@@ -644,7 +637,7 @@ h2 span {
 
 .video-frame {
   position: relative;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 10;
   overflow: hidden;
   background: var(--bg-dark);
 }
@@ -685,10 +678,6 @@ h2 span {
 @media (max-width: 1024px) {
   .container {
     width: min(var(--content-width), calc(100% - 7vw));
-  }
-
-  .landing-hero h1 {
-    font-size: clamp(4.8rem, 14vw, 9rem);
   }
 
   .project-grid {
@@ -780,10 +769,6 @@ h2 span {
     padding: 6rem 0 4rem;
   }
 
-  .landing-hero h1 {
-    font-size: clamp(4.2rem, 21vw, 7rem);
-  }
-
   .landing-intro p {
     font-size: 0.95rem;
   }
@@ -818,10 +803,6 @@ h2 span {
 
   .project-card {
     margin-bottom: 3rem;
-  }
-
-  .project-media {
-    min-height: 360px;
   }
 
   .video-section {

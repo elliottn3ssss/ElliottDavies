@@ -132,6 +132,11 @@ const audioTracks = [
   { title: "Neon Hours", role: "Tracked, Produced, Mixed, & Mastered", src: "assets/audio/ElliottDavies_NeonNours_Mastering Session 2026.9.mp3" }
 ];
 
+const videos = [
+  { id: "TPZcdZRf-rU", caption: "Live event stagecraft and LED video wall work." },
+  { id: "hmObrynIyAg", caption: "LED Warehouse." }
+];
+
 const renderPortfolio = () => {
   const grid = document.querySelector("[data-portfolio-grid]");
   if (!grid) return;
@@ -243,6 +248,31 @@ const initAudioPlayer = () => {
   loadTrack(0);
 };
 
+const renderVideos = () => {
+  const grid = document.querySelector("[data-video-grid]");
+  if (!grid) return;
+
+  grid.innerHTML = videos
+    .map(
+      ({ id, caption }) => `
+        <article class="video-card">
+          <div class="video-frame">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/${id}"
+              title="${caption}"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <p>${caption}</p>
+        </article>
+      `
+    )
+    .join("");
+};
+
 const initMobileNavigation = () => {
   const toggle = document.querySelector(".menu-toggle");
   const menu = document.querySelector(".nav-links");
@@ -269,4 +299,5 @@ document.querySelectorAll("[data-year]").forEach((year) => {
 
 renderPortfolio();
 initAudioPlayer();
+renderVideos();
 initMobileNavigation();
