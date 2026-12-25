@@ -176,13 +176,34 @@ h2 span {
 
 .landing-hero h1 {
   max-width: 850px;
-  margin-top: 1.5rem;
+  margin-top: 1.25rem;
   font-size: clamp(2rem, 10vw, 8rem);
+}
+
+.hero-profile {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  margin-bottom: 3.5rem;
+}
+
+.hero-profile-copy {
+  min-width: 0;
+}
+
+.hero-headshot {
+  width: clamp(112px, 13vw, 168px);
+  height: clamp(112px, 13vw, 168px);
+  flex: 0 0 auto;
+  object-fit: cover;
+  border-radius: 50%;
+  filter: drop-shadow(0 18px 24px rgba(0, 0, 0, 0.28));
 }
 
 .landing-intro {
   max-width: 720px;
-  margin-top: 3.5rem;
+  margin-top: 0;
 }
 
 .landing-intro p + p {
@@ -627,6 +648,12 @@ h2 span {
     background-position: 78% center;
   }
 
+  .hero-profile {
+    align-items: flex-end;
+    gap: 1.25rem;
+    margin-bottom: 3rem;
+  }
+
   .nav {
     min-height: 68px;
   }
@@ -683,6 +710,16 @@ h2 span {
 @media (max-width: 480px) {
   .container {
     width: calc(100% - 2rem);
+  }
+
+  .hero-profile {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .hero-headshot {
+    width: 104px;
+    height: 104px;
   }
 
   .brand {
