@@ -71,14 +71,6 @@ const portfolioItems = [
     alt: "Roller Red Carpet stage and runway with an LED wall at Fayetteville Town Center."
   },
   {
-    title: "Live Event Pyrotechnics",
-    description: "Pyrotechnics for live events.",
-    credit: "Rockdove with Ozark Production Services",
-    tag: "Live Event Production",
-    image: "assets/portfolio/live-event-pyrotechnics-rockdove.jpeg",
-    alt: "Pyrotechnics and red smoke over a stadium field during a live event."
-  },
-  {
     title: "Cosmic Canopy",
     description: "Outdoor Lighting Installation at Crystal Bridges.",
     credit: "Ozark Production Services",
