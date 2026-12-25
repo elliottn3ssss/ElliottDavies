@@ -645,7 +645,8 @@ h2 span {
 @media (max-width: 768px) {
   .site-background {
     background-attachment: scroll;
-    background-position: 65% 20%;
+    background-position: 68% 18%;
+    background-size: 100% auto;
   }
 
   .hero-profile {
