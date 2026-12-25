@@ -1,12 +1,5 @@
 const portfolioItems = [
   {
-    title: "Live Event Tracking",
-    description: "Live event multi-track audio recording.",
-    tag: "Live Event Production",
-    image: "assets/portfolio/live-event-tracking.jpeg",
-    alt: "Live event tracking console illuminated in a dark production setting."
-  },
-  {
     title: "Champions for Kids 2026",
     description: "LED wall and stage production for Champions for Kids at Rogers Convention Center.",
     credit: "Avad3 with Ozark Production Services",
@@ -29,6 +22,13 @@ const portfolioItems = [
     tag: "Live Event Production",
     image: "assets/portfolio/crystal-bridges-building-bridges-2026-led-walls.jpeg",
     alt: "Three Crystal Bridges displays onstage in the museum's event space."
+  },
+  {
+    title: "Live Event Tracking",
+    description: "Live event multi-track audio recording.",
+    tag: "Live Event Production",
+    image: "assets/portfolio/live-event-tracking.jpeg",
+    alt: "Live event tracking console illuminated in a dark production setting."
   },
   {
     title: "Mercy Gala — O' Night Divine",
