@@ -183,22 +183,33 @@ h2 span {
 .hero-profile {
   display: flex;
   align-items: center;
-  justify-content: flex-start;
-  gap: clamp(1.5rem, 3vw, 2.5rem);
-  margin-bottom: 3.5rem;
+  margin: 0;
 }
 
 .hero-profile-copy {
+  position: relative;
   min-width: 0;
 }
 
+.running-word {
+  position: relative;
+  display: inline-block;
+}
+
 .hero-headshot {
+  position: absolute;
+  top: calc(100% + 3rem);
+  left: 100%;
+  transform: translateX(-50%);
   width: clamp(112px, 13vw, 168px);
   height: clamp(112px, 13vw, 168px);
-  flex: 0 0 auto;
   object-fit: cover;
   border-radius: 50%;
   filter: drop-shadow(0 18px 24px rgba(0, 0, 0, 0.28));
+}
+
+.landing-hero h1 {
+  margin-bottom: 16.5rem;
 }
 
 .landing-intro {
@@ -650,9 +661,8 @@ h2 span {
   }
 
   .hero-profile {
-    align-items: flex-end;
-    gap: 2rem;
-    margin-bottom: 3rem;
+    align-items: flex-start;
+    margin: 0;
   }
 
   .nav {
@@ -713,12 +723,13 @@ h2 span {
     width: calc(100% - 2rem);
   }
 
+  .landing-hero h1 {
+    margin-bottom: 12.5rem;
+  }
+
   .hero-profile {
     width: 100%;
-    align-items: center;
-    flex-direction: column;
-    gap: 2rem;
-    margin-bottom: 2rem;
+    align-items: flex-start;
   }
 
   .hero-profile-copy {
