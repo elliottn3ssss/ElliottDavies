@@ -624,6 +624,7 @@ h2 span {
 @media (max-width: 768px) {
   .site-background {
     background-attachment: scroll;
+    background-position: 78% center;
   }
 
   .nav {
