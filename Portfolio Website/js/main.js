@@ -1,6 +1,7 @@
 const portfolioItems = [
   {
     title: "Live Event Tracking",
+    description: "Live event multi-track audio recording.",
     tag: "Live Event Production",
     image: "assets/portfolio/live-event-tracking.jpeg",
     alt: "Live event tracking console illuminated in a dark production setting."
