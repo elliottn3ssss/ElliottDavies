@@ -645,12 +645,12 @@ h2 span {
 @media (max-width: 768px) {
   .site-background {
     background-attachment: scroll;
-    background-position: 78% center;
+    background-position: 65% 20%;
   }
 
   .hero-profile {
     align-items: flex-end;
-    gap: 1.25rem;
+    gap: 2rem;
     margin-bottom: 3rem;
   }
 
@@ -713,8 +713,15 @@ h2 span {
   }
 
   .hero-profile {
-    align-items: flex-start;
+    width: 100%;
+    align-items: center;
     flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .hero-profile-copy {
+    width: 100%;
   }
 
   .hero-headshot {
