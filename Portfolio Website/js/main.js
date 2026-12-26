@@ -25,7 +25,7 @@ const portfolioItems = [
   },
   {
     title: "Rising Generations at Crystal Bridges",
-    description: "LED wall production for Rising Generations at Crystal Bridges.",
+    description: "Live event production for Rising Generations at Crystal Bridges.",
     credit: "Forge Productions with Ozark",
     tag: "Live Event Production",
     image: "assets/portfolio/rising-generations-crystal-bridges.jpeg",
