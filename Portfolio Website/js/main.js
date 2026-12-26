@@ -24,6 +24,14 @@ const portfolioItems = [
     alt: "Three Crystal Bridges displays onstage in the museum's event space."
   },
   {
+    title: "Rising Generations at Crystal Bridges",
+    description: "LED wall production for Rising Generations at Crystal Bridges.",
+    credit: "Forge Productions with Ozark",
+    tag: "Live Event Production",
+    image: "assets/portfolio/rising-generations-crystal-bridges.jpeg",
+    alt: "Rising Generations stage graphics and LED displays at Crystal Bridges."
+  },
+  {
     title: "Live Event Tracking",
     description: "Live event multi-track audio recording.",
     tag: "Live Event Production",
@@ -122,7 +130,7 @@ const portfolioItems = [
 
 const audioTracks = [
   { title: "New Pair, Don't Care", role: "Tracked, Produced, Mixed, & Mastered", src: "assets/audio/new-pair-dont-care.mp3" },
-  { title: "Neon Hours", role: "Tracked, Produced, Mixed, & Mastered", src: "assets/audio/ElliottDavies_NeonNours_Mastering Session 2026.9.mp3" }
+  { title: "Neon Hours", role: "Tracked, Produced, Mixed, & Mastered", src: "assets/audio/ElliottDavies_Neon_Hours_Mastering_Session_2026.9.mp3" }
 ];
 
 const renderPortfolio = () => {
