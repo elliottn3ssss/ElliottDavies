@@ -269,6 +269,19 @@ h2 span {
   text-transform: uppercase;
 }
 
+.education {
+  margin: 0 0 10vh;
+  color: var(--text-muted);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.education strong {
+  color: var(--accent-orange);
+}
+
 .skill-icon {
   display: grid;
   width: 32px;
@@ -657,6 +670,10 @@ h2 span {
   .site-background::before {
     background-position: 68% center;
     background-size: cover;
+  }
+
+  .education {
+    margin-bottom: 4rem;
   }
 
   .hero-profile {
