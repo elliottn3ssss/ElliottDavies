@@ -492,6 +492,7 @@ h2 span {
   gap: 3rem;
   align-items: start;
   margin-top: 28vh;
+  margin-bottom: 28vh;
 }
 
 .audio-heading h2 {
@@ -711,6 +712,7 @@ h2 span {
   .audio-section {
     display: block;
     margin-top: 16rem;
+    margin-bottom: 16rem;
   }
 
   .audio-player-card {
