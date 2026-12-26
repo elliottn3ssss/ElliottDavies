@@ -417,7 +417,7 @@ h2 span {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
-  margin-top: 10vh;
+  margin-top: 20vh;
 }
 
 .project-card {
@@ -491,7 +491,7 @@ h2 span {
   grid-template-columns: 0.7fr 1.3fr;
   gap: 3rem;
   align-items: start;
-  margin-top: 14vh;
+  margin-top: 28vh;
 }
 
 .audio-heading h2 {
@@ -710,7 +710,7 @@ h2 span {
 
   .audio-section {
     display: block;
-    margin-top: 8rem;
+    margin-top: 16rem;
   }
 
   .audio-player-card {
