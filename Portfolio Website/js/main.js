@@ -197,7 +197,9 @@ const initAudioPlayer = () => {
 
   const loadTrack = (index) => {
     const track = audioTracks[index];
+    audio.pause();
     audio.src = track.src;
+    audio.load();
     title.textContent = track.title;
     role.textContent = track.role;
     progress.value = "0";
